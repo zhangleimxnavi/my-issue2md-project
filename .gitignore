@@ -3,3 +3,5 @@
 .idea/
 *.DS_Store
 /my-issue2md-project
+*.exe
+output.md
